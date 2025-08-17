@@ -6,7 +6,7 @@ Welcome! This wiki expands on setup, usage tips, and FAQs for the **Java‑only*
 A tiny clipboard utility that remembers your recent text snippets (default 10) and lets you quickly copy them again from a system tray menu. Everything runs locally; no network calls.
 
 ## Key Capabilities
-- Java‑only (AWT/Swing), no external libraries
+- Java‑only, no external libraries
 - System tray picker of recent items (newest first)
 - Pause/Resume, Clear history
 - Persistence to `~/.clipboard-history/history.txt`
